@@ -6,7 +6,11 @@
 [![Methodology](https://img.shields.io/badge/Research-Methods_and_sources-005ea8)](docs/methodology.md)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE)
 
-A bilingual interactive research deck that examines the thesis that economic rent may shift toward industry bottlenecks as foundation models become more interchangeable. It separates the source report, social-media retellings, external evidence, scenario assumptions, and author interpretation, and includes an adjustable sensitivity simulator.
+**Where does the money in AI end up?** An interactive research deck that tests one thesis: as foundation models become interchangeable, economic rent shifts toward the bottlenecks around them, such as data, energy, distribution, workflow and legal accountability.
+
+- **Visual:** 15 scroll-through sections with interactive charts, a source gallery and a three-parameter simulator that shows how the conclusion moves with falling inference prices, capital-expenditure growth and how fast AI agents take over work.
+- **Precise:** an evidence ledger separates the source report, social-media retellings, external estimates, scenario assumptions and author interpretation, so every claim shows how far it can be trusted.
+- **Built with:** plain HTML/JavaScript and Apache ECharts on structured data built by scripts, in English and Chinese, published on GitHub Pages with contract tests.
 
 **Live site:** <https://zubin-li.github.io/ai-commanding-heights-analysis/>
 
