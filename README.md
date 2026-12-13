@@ -1,42 +1,42 @@
-[中文](README.md) · [English](README_EN.md)
+[English](README.md) · [简体中文](README.zh-CN.md)
 
-# AI 制高点：盈利能力与价值捕获分析
+# AI Commanding Heights: Profitability and Value-Capture Analysis
 
-[![在线研究演示](https://img.shields.io/badge/GitHub_Pages-在线访问-0969da?logo=github)](https://zubin-li.github.io/ai-commanding-heights-analysis/)
-[![研究方法](https://img.shields.io/badge/研究-方法与来源-005ea8)](docs/methodology.md)
-[![License: MIT](https://img.shields.io/badge/代码许可-MIT-yellow.svg)](LICENSE)
+[![Live research deck](https://img.shields.io/badge/GitHub_Pages-Live-0969da?logo=github)](https://zubin-li.github.io/ai-commanding-heights-analysis/)
+[![Methodology](https://img.shields.io/badge/Research-Methods_and_sources-005ea8)](docs/methodology.md)
+[![License: MIT](https://img.shields.io/badge/Code-MIT-yellow.svg)](LICENSE)
 
-一个中英文交互式研究演示，用于检验“大模型商品化后，经济租将转移到产业瓶颈”这一命题。项目把原始报告、社交媒体二次传播、外部数据、情景假设和作者判断分开呈现，并提供可调参数的敏感性模拟器。
+A bilingual interactive research deck that examines the thesis that economic rent may shift toward industry bottlenecks as foundation models become more interchangeable. It separates the source report, social-media retellings, external evidence, scenario assumptions, and author interpretation, and includes an adjustable sensitivity simulator.
 
-**在线访问：** <https://zubin-li.github.io/ai-commanding-heights-analysis/>
+**Live site:** <https://zubin-li.github.io/ai-commanding-heights-analysis/>
 
-**完整研究文本：** [`docs/strategic_report.md`](docs/strategic_report.md)
+**Full research text:** [`docs/strategic_report.md`](docs/strategic_report.md)
 
-## 研究问题
+## Research questions
 
-- 基础模型的单位推理价格下降，是否必然意味着模型层无法捕获价值？
-- AI 基础设施资本开支与可归因收入之间可能存在多大的回报缺口？
-- 数据、能源、分发、工作流和法律责任中，哪些瓶颈更可能保留议价权？
-- 社交媒体对原报告的哪些表述可以复核，哪些属于推断或误读？
-- 当关键假设改变时，情景结果对推理价格、资本开支和企业采用率有多敏感？
+- Does a falling unit price for model inference necessarily prevent the model layer from capturing value?
+- How large could the return gap between AI-infrastructure capital expenditure and attributable revenue become?
+- Which bottlenecks in data, energy, distribution, workflow, and legal accountability may retain bargaining power?
+- Which claims in social-media summaries are reproducible, and which are inference or misinterpretation?
+- How sensitive are scenario results to assumptions about inference prices, capital expenditure, and enterprise adoption?
 
-网页采用连续纵向研究演示形式，默认英文和亮色主题；支持中文、暗色主题、15 个章节、交互图表、来源图集、核查台账以及三参数敏感性模拟器。
+The site is a continuous vertical research deck. It defaults to English and a light theme and provides Chinese, a dark theme, 15 sections, interactive charts, a source gallery, an evidence ledger, and a three-parameter sensitivity simulator.
 
-## 证据阅读规则
+## How to read the evidence
 
-| 层级 | 含义 | 应如何使用 |
+| Layer | Meaning | Appropriate use |
 | --- | --- | --- |
-| 来源事实 | 可追溯到已列明的公开来源或公司披露 | 检查原始链接、统计口径和发布日期 |
-| 外部估计 | 第三方研究机构的估算或模型结果 | 保留其假设与不确定性 |
-| 项目情景 | 仓库为敏感性分析设置的参数 | 用于比较方向，不是预测 |
-| 作者判断 | 对价值捕获和职业/产业影响的解释 | 作为待检验观点，不是已证事实 |
+| Source fact | Traceable to a listed public source or company disclosure | Check the original link, definition, and publication date |
+| External estimate | A third party's estimate or model output | Preserve its assumptions and uncertainty |
+| Project scenario | Parameters set by this repository for sensitivity analysis | Compare directions; do not treat as a forecast |
+| Author interpretation | Analysis of value capture and industry or career effects | Treat as a thesis to test, not an established fact |
 
 > [!CAUTION]
-> 本项目不是投资建议。未来年份的数值、资本缺口、行业排名和模拟输出均可能依赖假设；“已核查”只应表示列明证据支持特定表述，不代表整份论证已被证明。阅读结论前请先查看 [`docs/citations.md`](docs/citations.md)、[`docs/data_dictionary.md`](docs/data_dictionary.md) 和 [`docs/methodology.md`](docs/methodology.md)。
+> This project is not investment advice. Future-year values, capital gaps, sector rankings, and simulator outputs can depend on assumptions. “Checked” should mean that cited evidence supports a specific statement—not that the entire argument has been proven. Read [`docs/citations.md`](docs/citations.md), [`docs/data_dictionary.md`](docs/data_dictionary.md), and [`docs/methodology.md`](docs/methodology.md) before relying on a conclusion.
 
-## 本地运行
+## Run locally
 
-需要 Python 3，无需前端构建步骤。
+Python 3 is required; there is no frontend build step.
 
 ```bash
 git clone https://github.com/zubin-li/ai-commanding-heights-analysis.git
@@ -44,51 +44,51 @@ cd ai-commanding-heights-analysis
 python3 server.py
 ```
 
-打开 <http://127.0.0.1:8080>。也可以运行 `npm run serve` 或 `./run.sh`。建议通过 HTTP 服务访问，而不是直接打开 `index.html`。
+Open <http://127.0.0.1:8080>. You can also run `npm run serve` or `./run.sh`. Serving the project over HTTP is recommended instead of opening `index.html` directly.
 
-## 验证
+## Verification
 
 ```bash
 npm test
 ```
 
-该命令检查项目文件、结构化数据、国际化键和关键页面契约。它不是视觉回归或事实真伪的自动证明；真实浏览器验收还应覆盖桌面/移动视口、中英文、主题切换、图表、弹窗、键盘操作和模拟器状态变化。
+This checks project files, structured data, i18n keys, and key page contracts. It is not automated proof of visual quality or factual truth. Real-browser acceptance should additionally cover desktop and mobile viewports, both languages, both themes, charts, dialogs, keyboard behavior, and observable simulator state changes.
 
-如需重建结构化数据：
+To rebuild structured data:
 
 ```bash
 npm run data:build
 ```
 
-## 目录导航
+## Repository map
 
-| 路径 | 用途 |
+| Path | Purpose |
 | --- | --- |
-| `index.html`, `i18n.js` | 连续研究演示、交互和双语文案 |
-| `data/` | 图表、核查台账与情景输入 |
-| `docs/strategic_report.md` | 长篇研究报告 |
-| `docs/methodology.md` | 研究方法、证据分层与限制 |
-| `docs/citations.md` | 来源和引用信息 |
-| `docs/data_dictionary.md` | 指标、单位和计算口径 |
-| `images/` | 被分析的 19 页原始传播材料 |
-| `tests/` | 项目契约与回归检查 |
-| `scripts/` | 数据与页面生成脚本 |
+| `index.html`, `i18n.js` | Continuous research deck, interactions, and bilingual copy |
+| `data/` | Chart inputs, evidence ledger, and scenario inputs |
+| `docs/strategic_report.md` | Long-form research report |
+| `docs/methodology.md` | Research method, evidence levels, and limitations |
+| `docs/citations.md` | Sources and citation information |
+| `docs/data_dictionary.md` | Metrics, units, and calculation definitions |
+| `images/` | The 19-page source material being analysed |
+| `tests/` | Project contract and regression checks |
+| `scripts/` | Data and page generation scripts |
 
-## 已知边界
+## Known limitations
 
-- 本项目基于一个特定报告及其传播材料，不是 AI 产业的完整系统综述。
-- 不同来源的年份、统计单位和定义可能不一致，不能在缺少归一化时直接比较。
-- 模拟器用于敏感性分析；参数分布和输出不代表概率预测。
-- 公司交易、财报和采用率会随时间变化，引用结论应重新核对发布日期与原始文件。
-- 职业和产业建议属于分析观点，应结合个人情况与独立研究判断。
+- The project starts from one report and a specific set of retellings; it is not a complete systematic review of the AI industry.
+- Sources may use different years, units, and definitions and should not be compared without normalisation.
+- The simulator is for sensitivity analysis; its parameter ranges and output are not probabilistic forecasts.
+- Transactions, financial disclosures, and adoption metrics change over time. Recheck dates and primary documents before citing a conclusion.
+- Career and sector recommendations are analytical opinions and require independent judgement.
 
-发现引用、计算或界面问题时，请在 [GitHub Issues](https://github.com/zubin-li/ai-commanding-heights-analysis/issues) 中提供具体章节、数据字段和复现步骤。
+For citation, calculation, or interface defects, open a [GitHub issue](https://github.com/zubin-li/ai-commanding-heights-analysis/issues) with the section, data field, and reproduction steps.
 
-## 维护者与贡献
+## Maintainers and contributions
 
-- [Zubin Li](https://github.com/zubin-li) — 项目负责人、研究框架与数据架构
-- Antigravity — AI 开发助手，参与前端实现与质量检查
+- [Zubin Li](https://github.com/zubin-li) — project lead, research framework, and data architecture
+- Antigravity — AI development assistant; frontend implementation and quality checks
 
-## 许可与引用
+## License and citation
 
-代码使用 [MIT License](LICENSE)。来源材料和图片仍受其原权利人的许可约束。引用项目时可使用 [`CITATION.cff`](CITATION.cff)，引用具体事实时应优先引用相应原始来源。
+Code is released under the [MIT License](LICENSE). Source material and images remain subject to their original rights. Use [`CITATION.cff`](CITATION.cff) to cite the project; cite the corresponding primary source for individual factual claims.
